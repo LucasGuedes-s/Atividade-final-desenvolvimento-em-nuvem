@@ -1,0 +1,13 @@
+generatorOptions:
+
+  disableNameSuffixHash: true
+
+
+secretGenerator:
+
+  - name: mysql-pass
+
+    literals:
+
+      - password=mysqldolucas
+
